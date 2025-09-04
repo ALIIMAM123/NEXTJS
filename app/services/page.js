@@ -5,7 +5,18 @@ const Services = () => {
     return (
         <>
             <div>Welcome to Services Page !</div>
-            <Link href='/' >Home</Link>
+            <div>
+                <Link href='/services/appDev'>App Development</Link>
+            </div>
+            <div>
+                <Link href='/services/webdev'>Web Development</Link>
+            </div>
+            <div>
+                <Link href='/services/seo'>SEO</Link>
+            </div>
+            <div>
+                <Link href='/services/design'>Design</Link>
+            </div>
         </>
 
     )
