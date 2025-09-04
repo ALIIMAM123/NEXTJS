@@ -1,9 +1,15 @@
 import Link from "next/link";
 
-export default function Home() {
+export default async function Home(props) {
+  const { params, searchParams } = props;
+  console.log(await params ,'params')
+ console.log(await searchParams ,'searchparams' )
   return (
     <>
       <h1>Welcome to Homepage ! Teachnical Services</h1>
+        <div>
+       <Link href='blog' >Blog</Link>
+      </div>
       <div>
      <Link href='about' >About</Link>
       </div>
