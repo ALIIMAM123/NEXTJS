@@ -1,9 +1,13 @@
 import React from 'react'
 
+export const metadata = {
+    title: 'Blog'
+}
 const BlogPage = async (props) => {
+
     return (
         <>
-            <div>BlogPage</div>
+            <div>Blog Listing </div>
 
         </>
     )

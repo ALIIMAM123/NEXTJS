@@ -1,5 +1,9 @@
 import React from 'react'
 
+export const metadata = {
+    title: 'Services',
+}
+
 const ServicesLayout = ({ children }) => {
     return (
         <section>
