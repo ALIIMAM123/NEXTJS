@@ -1,10 +1,26 @@
+ 'use client'
 import React from 'react'
 
-const Comments = async() => {
-// await  new Promise((resolve,reject) => setTimeout(resolve('resolved',5000)))  //wrong 
-   await new Promise((resolve,reject) => setTimeout(() => resolve('resolved'),3000))
+const Comments = () => {
+
+    // Hyderation error 
+    if(typeof window === 'undefined'){
+        return(
+            <div>
+              efkkfef wfofoekor ekqppkeqpe noqo2qfof2 ro2jworjowr pfqpgp qegpj
+              eqgpjrgj eqgjepjq ekqppkeqpe noqo2qfof2 ro2jworjowr pfqpgp qegpj
+              eqgpjrgj
+              ekqppkeqpe noqo2qfof2 ro2jworjowr pfqpgp qegpj
+              eqgpjrgj
+              ekqppkeqpe noqo2qfof2 ro2jworjowr pfqpgp qegpj
+              eqgpjrgj
+              ekqppkeqpe noqo2qfof2 ro2jworjowr pfqpgp qegpj
+              eqgpjrgj
+            </div>
+        )
+    }
   return (
-    <div> 200 Likes</div>
+    <div> 200 Comments</div>
   )
 }
 

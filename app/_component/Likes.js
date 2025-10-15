@@ -1,11 +1,21 @@
-import React from 'react'
+'use client'
+import React,{useState} from 'react'
 
 
-const Likes = async() => {
-// await  new Promise((resolve,reject) => setTimeout(resolve('resolved',5000)))  //wrong 
-   await new Promise((resolve,reject) => setTimeout(() => resolve('resolved'),3000))
+const Likes = () => {
+   const [likes,setLikes] = useState(0);
+
+   const handleIncCount = () => {
+    setLikes((count) => count + 1)
+   }
+    if(typeof localStorage !== 'undefined' && typeof window !== 'undefined'){
+    console.log(localStorage ,'localstorage');
+    console.log(window ,'window')
+
+    }
+  
   return (
-    <div> 200 Likes</div>
+    <div onClick={handleIncCount}>Like-{likes}</div>
   )
 }
 
