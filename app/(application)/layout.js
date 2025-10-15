@@ -17,4 +17,4 @@ export default function ApplicationLayout({ children }) {
       <footer style={{ backgroundColor: 'green' }}>Footer - (Application)</footer>
     </>
   );
-}
+} 
