@@ -1,16 +1,26 @@
+import { Suspense } from "react";
+import TodosComponent from "../_component/TodosComponent/page";
+import SlowComponent1s from "../_component/SlowComponent1s/page";
+import SlowComponent2s from "../_component/SlowComponent2s/page";
+import SlowComponent3s from "../_component/SlowComponent3s/page";
+
 const Todos  = async () => {
-    const response =   await fetch('https://jsonplaceholder.typicode.com/posts?_limit=5');
-    const todos = await response.json();
-    console.log(todos)
+ 
     return (
-        <div className="todos-container">
-        {todos.map((item) => (
-            <div className="todo-wrapper-card" key={item.title}>
-                <h2>{item.title}</h2>
-                <p>{item.body}</p>
-            </div>
-        ))}
-        </div>
+       <div>
+        <Suspense fallback={<div>Loading...</div>}>
+           <TodosComponent />
+        </Suspense>
+          <Suspense fallback={<div>Loading...</div>}>
+           <SlowComponent1s />
+        </Suspense>
+         <Suspense fallback={<div>Loading...</div>}>
+           <SlowComponent2s />
+        </Suspense>
+         <Suspense fallback={<div>Loading...</div>}>
+           <SlowComponent3s />
+        </Suspense>
+       </div>
     )
 }
 
