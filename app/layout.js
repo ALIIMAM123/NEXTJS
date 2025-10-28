@@ -1,3 +1,5 @@
+import '../app/index.css'
+
 export const metadata = {
   title: {
     template: '%s | Technical Agency',
@@ -5,6 +7,8 @@ export const metadata = {
   },
   description: 'Hello world !'
 }
+
+
 
 
 
