@@ -1,4 +1,8 @@
+import { useContext } from 'react';
 import '../app/index.css'
+import NewHeader from './_component/NewHeader/page';
+import { ThemeProvider } from './context/ThemeContext';
+// import { ThemeProvider } from './context/ThemeContext';
 
 export const metadata = {
   title: {
@@ -12,12 +16,16 @@ export const metadata = {
 
 
 
-
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className=''>
       <body>
-        {children}
+        
+        {/* <ThemeProvider> */}
+          <ThemeProvider>
+          {children}
+          </ThemeProvider>
+        {/* </ThemeProvider>    */}
       </body>
     </html>
   );
