@@ -1,13 +1,13 @@
-"use client"
+"use client";
 
-import React from 'react'
+export default function ErrorPage({ error, reset }) {
 
-const error = () => {
   return (
-    <div>
-      Error Occured on Root layout 
-    </div>
-  )
+    <html>
+      <body>
+        <h1>Something went wrong </h1>
+        <p>{error.message}</p>
+      </body>
+    </html>
+  );
 }
-
-export default error
